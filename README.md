@@ -28,6 +28,7 @@
 <p align="center"><sub>from <a href="https://www.deep-log.com">deep·log</a> — auto-updated on each publish</sub></p>
 
 <!-- LATEST:START -->
+- [하이드레이션 경고를 CI 실패로 바꾸기; CSP nonce 은닉과 4단계 검증 파이프라인](https://www.deep-log.com/development/web/react/troubleshooting/hydration-errors-ci-harness) — `React` · 11.28
 - [글을 지우고 다시 정리하기로 했다](https://www.deep-log.com/insights/personal/pausing-automation-and-writing-again) — `Personal` · 11.21
 <!-- LATEST:END -->
 
