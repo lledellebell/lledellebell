@@ -29,6 +29,7 @@
 
 <!-- LATEST:START -->
 - [Blender Python으로 마스코트를 만들고 고쳤다](https://www.deep-log.com/development/tools/blender-mascot-iteration) — `Tools` · 12.06
+- [Matt Pocock은 AI와 어떻게 프로그래밍할까](https://www.deep-log.com/ai-ml/techniques/adapting-matt-pocock-skills) — `AI/ML` · 12.05
 - [하이드레이션 경고를 CI 실패로 바꾸기; CSP nonce 은닉과 4단계 검증 파이프라인](https://www.deep-log.com/development/web/react/troubleshooting/hydration-errors-ci-harness) — `React` · 11.28
 - [글을 지우고 다시 정리하기로 했다](https://www.deep-log.com/insights/personal/pausing-automation-and-writing-again) — `Personal` · 11.21
 <!-- LATEST:END -->
